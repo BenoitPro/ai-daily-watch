@@ -3101,3 +3101,9 @@ Daily AI watch entries will be appended here.
 - [Ask HN: What models do you use for tasks Anthropic/OpenAI don't approve of?](https://news.ycombinator.com/item?id=50456394)
   Source: Hacker News
   Implication: Model quality and capability shifts are worth watching for product planning.
+
+## 2026-11-21
+
+- [Low signal day for AI news](https://github.com)
+  Source: Internal fallback
+  Implication: No strong signal surfaced today, but the daily log still captures continuity.
