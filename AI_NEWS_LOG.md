@@ -3143,3 +3143,33 @@ Daily AI watch entries will be appended here.
 - [OpenAI's agents finish 46% of long tasks as Ireland logs 9 halted AI launches](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMmFrdnVRZE55cXgwLUZIR3VVdnBTX1E1R0tMZXktN2FVajdMZlJPTGQ5ZVpfVk9tMG9nY3hwNEZxSkhrdTRRX0dzOW5sNGNLSDB5bWl5MWJjaThhSHdkM3VyclU3TW1vZGZMblRfd2hGcDRhcXhJNU41eFl0NU9BSEhMbW9RbFgtOUgwdTBYQWxCSWNTREpnWQ?oc=5)
   Source: PPC Land
   Implication: AI agents are becoming more practical for day-to-day workflows.
+
+## 2026-11-24
+
+- [Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUdkSUFqUUdSaDIwclBOdjhNS2ltR3hsOW4tQTlMTzAzVjVrazZLN3J1eWJsYm02NDBOcUFlLXdoRV9CY3F2OHdwb215cm5mamdRZTBBS19keDhieXZiQ080SnJlTFVsNEpjNkEzMlBjOUhTSHNHTzZwNHJiYTBzSnpDemUwdFNxTXNDRHB3VEs5cnhIUTJpZ1FMd3Z1OTBXRG00Q0dlSmlqUW53eEd2dDJKaVJlRDVQdXFB?oc=5)
+  Source: TechCrunch
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Perplexity and Intelligence](https://news.google.com/rss/articles/CBMiY0FVX3lxTE96Sm1EaVlsMHctNGtBMDBYdVRreWpySVdVS1RhSVZCUzk3enZHQmlIS3lWY2Rmajh2Q3RNZWU2RDEwc3ZEX2tONEpsbEN6RXowZk1ySVdaWXVVR09jX21aelV6UQ?oc=5)
+  Source: OpenAI
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Cisco, OpenAI Launch Project to Safeguard Agentic AI](https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWRzSVl5NXdtMlRvTWxOYmItRm53SkNyVGdNOVhPSkZGMV82cHJhdWNYeDRrLVlUaUxPTC1QX0IyX2d4UkNKTkF1NVd3d21tcUc5QWk4Wm1qUWl3QlVxOFBJV3lpaWxreUxWaEdpRXZpR29YcUpsa1dJYkVGMDh4a0llVUZJaDBYa3ZsbWNR?oc=5)
+  Source: WSJ
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [OpenAI’s coding agents finish nearly half of two- to four-hour research tasks unaided](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd25xYWRnTUNGQ25xcmxUbERzYTBDd21Fajd6T29wdDZLOVNtUThRakFzeTVxdDJzSlRjTWw3bnZoNzRGNTdEN3pHZUtfNk1vZWVxME5PQkhRcFBWTUtoUzhwbUNMRmhhZERFTFMzdEJGU0ExZG5odXhkUnFUMnB5NWxJR1J1ak13MTRTaHh3Qzc3OXJNWDFPV2lDZWdsMS1PS2lWZ3NuV2VRek5GUl9kbkJnOG1YT25QaDlBYWJMS1dIUQ?oc=5)
+  Source: EdTech Innovation Hub
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [OpenAI Pitches Perplexity Score to Set AI Safety Limits](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHlMalVqVFZXTWVIMmdLZDVFLUYtZUk3aW5uTEJQUEhRdFdUUlVreGJ2SmlQM2FVOWtORkNDakc4bU8xUHVkUUR0dnZYcDJ5MldYWXNRNk1zSGxpUXZJTmszUnQ1RWdub3RRRkNCOUMtRTJzTm5OUHBfazlYS2RlbTQwWGVnVDVuVnp0Um5UaTE2MmxGLURvU1dtNGNsWU1IOWY1OC1fZDhfVFp4WHhKSkFjdw?oc=5)
+  Source: PYMNTS.com
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Jensen Huang's fall hits 'open' models in boost to Anthropic and OpenAI](https://www.ft.com/content/418ca885-fbcf-4b9f-a8b9-2bd60b543fc5)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Warning of interruptions as AI models by Anthropic, OpenAI and others evolve](https://www.abc.net.au/news/2026-11-13/regulator-apra-warns-of-interruptions-as-frontier-ai-evolves/107378944)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
