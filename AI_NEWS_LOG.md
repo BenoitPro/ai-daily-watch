@@ -3173,3 +3173,9 @@ Daily AI watch entries will be appended here.
 - [Warning of interruptions as AI models by Anthropic, OpenAI and others evolve](https://www.abc.net.au/news/2026-11-13/regulator-apra-warns-of-interruptions-as-frontier-ai-evolves/107378944)
   Source: Hacker News
   Implication: Model quality and capability shifts are worth watching for product planning.
+
+## 2026-11-25
+
+- [Low signal day for AI news](https://github.com)
+  Source: Internal fallback
+  Implication: No strong signal surfaced today, but the daily log still captures continuity.
