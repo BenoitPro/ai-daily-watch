@@ -3269,3 +3269,33 @@ Daily AI watch entries will be appended here.
 - [Jensen Huang's fall hits 'open' models in boost to Anthropic and OpenAI](https://www.ft.com/content/418ca885-fbcf-4b9f-a8b9-2bd60b543fc5)
   Source: Hacker News
   Implication: Model quality and capability shifts are worth watching for product planning.
+
+## 2026-11-29
+
+- [Apple Enters the AI Agent Race as It Takes on OpenAI, Anthropic, and Meta. What That Means for AAPL Stock.](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYXdfa3Bna1FYMHFuMy1haFR5VzUwdDBta2xLbzU3UnhnTlZVQ1JETWFKT0ZORGNDeVQyNEF5dHQ0X3loYXNlVktodi1xMHR6eTdUdGVxSnhMS1NJN0lXZnBuQTdWRGVoN3ctYkk0Y0hXSkpfLUhEQXY4N0dxcUpyQkRsYkU4NWhMVDNmMjQ0a0xXdmdCWktWaVhBYlZUd2hSNzBoOWtCTWloa1RscW9KcEdBZms1YUxlRktHM0VveVhYS0VnMDVKaGx2TzA5QkJYeTlUSENUOTV3bjZNTG5F?oc=5)
+  Source: Barchart.com
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Anthropic and OpenAI Race to Embed Engineers as Faith in AI Buildout Wobbles](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjVBQmdpU09pZXdvRmNYTnpTRThRVUxldWJRVDR0dDk5RjVJM0c1WWN1SzU2LXNzakp4aHB5TVlsRjlkdldhWjVlOVRoMW9zZmNXelFKS0IxLVo4OG9JZ0hBcS1SbV95QXpxR0d1Rnh1VWxfNmxOZU85VkhtUGdNMERTdFdhRHhlOFpn?oc=5)
+  Source: Barron's
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Scoop: Anthropic and OpenAI employees fear unreleased AI models are too unsafe to release](https://news.google.com/rss/articles/CBMiggFBVV95cUxNWnJmY2hLTWlhTHcwN3pVSEhYOXlYUThYQXJ3RWxobVlPR2lweWpSQUY1NklSLVNVUHI4c0wwdnN3azBiV05wTVV6ZmRMTllRR1dvcmNYdjRheHZDOUNVaTBxUFpuS3BZUVBvZ2tpMlpTSS1oYWZ3SC16RVZEME51a0FB?oc=5)
+  Source: Axios
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Why OpenAI and Anthropic are holding back their latest models](https://twitter.com/kimmonismus/status/2125602411540566221)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Anthropic and OpenAI employees fear unreleased AI models too unsafe to release](https://tech.yahoo.com/ai/claude/articles/scoop-anthropic-openai-employees-fear-104505580.html)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Jensen Huang's fall hits 'open' models in boost to Anthropic and OpenAI](https://www.ft.com/content/418ca885-fbcf-4b9f-a8b9-2bd60b543fc5)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [OpenAI is building "Athena" data platform to cut down on AI agent guesswork](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTk85RFhOaVQ1UzZ5ZmN5cjd1ZWhGSXlfR1hEZEYtelMzb3M3a3B2RWlFaWlxMUYtbnlWSHZwdVhjMWR2cXBIVmtaTGUtbzRhVVRBWFF2VDlVaGh4OXVJVVlSdFJBN1kwVEJ3QXpjeVNYWlBJQmJKSVFrX0F5cUFwVk9mdXZDcTJLNXJROGFPeVJpeF9fbXZxYnZBOFBEd2c?oc=5)
+  Source: The Decoder
+  Implication: AI agents are becoming more practical for day-to-day workflows.
