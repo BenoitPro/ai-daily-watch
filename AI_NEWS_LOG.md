@@ -3299,3 +3299,33 @@ Daily AI watch entries will be appended here.
 - [OpenAI is building "Athena" data platform to cut down on AI agent guesswork](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTk85RFhOaVQ1UzZ5ZmN5cjd1ZWhGSXlfR1hEZEYtelMzb3M3a3B2RWlFaWlxMUYtbnlWSHZwdVhjMWR2cXBIVmtaTGUtbzRhVVRBWFF2VDlVaGh4OXVJVVlSdFJBN1kwVEJ3QXpjeVNYWlBJQmJKSVFrX0F5cUFwVk9mdXZDcTJLNXJROGFPeVJpeF9fbXZxYnZBOFBEd2c?oc=5)
   Source: The Decoder
   Implication: AI agents are becoming more practical for day-to-day workflows.
+
+## 2026-11-30
+
+- [Apple Enters the AI Agent Race as It Takes on OpenAI, Anthropic, and Meta. What That Means for AAPL Stock.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQTBzOVZwVmduRG8yZEdiOU5HdWdEdFlUUlhGX3ZkcWY2bGJLTDdlNkt4WUVEMC1EQTJDc2xtV0R1VnE3OGhWRmY3SlNaSDBlc01WSHpxaEJzVVVncVZ6U2dzWG9sanJHWHB1OUtwNnNyWUZnb1pCdkNYaFlOS2xlM0w4U0tkNzRlRVBhTjNtR0ZDN09Q?oc=5)
+  Source: Yahoo Finance
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Why Is OpenAI Waiting Until 2027 to Go Public While Anthropic Already Trades?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZUVQLUJyLWlxV3RhRzU2NTBzZnVhc2FKcEVfbnJGRXY0bUc5azVwakFqbmJ5a1pOZ3J6aVk0cjVUUkk5d1U5Q19XVmdxdXVKZEtJUkU5ZW9WWkpKVnUyNkZlR19ralR5dl9yckxOYU8tQUFKTS12dzdScnB0a1Znb1ZNOG15UzZ0d3BDeW15cWE1TGFFQ2RtOVRTeFFNdE9RUkxlM2dCRks?oc=5)
+  Source: Coinpaper
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic doesn't like hiring Chinese, half of OpenAI and Anthropic employees dating each other: Researcher](https://news.google.com/rss/articles/CBMigAJBVV95cUxNOXhkMFY5NWFMeXBVaEl6eDJWSzdFaTQyZ2hIckZ6VXRRbEZCZ0pwUVVZS3pxVk56NnIxbWZSXzZGWXV5aWNpNHRqMGh4NVBJck1QZ24xbzRUZVd4bTVOVHNwaUNXWm1SNUhKOGdoTGlWU0xLMDJGNnY1YnhfZTRzMUlhWkxfYV96cFFJRVEwS2NndzNQTExrSkxvQU1nSnk0UEY1Mm93MFdtTWFkUWg4U2hwV09xemEzLXdzdEg0aE55ZWFQWWZaa25WMTZ1U0l4amxBOGFORWJHY092Q3BKSTdMY3BiVmZYckI1emRkNWJYUC1Sc09WeVl0d0NQSURx0gGGAkFVX3lxTE9GZzVacG5Gb2ZRSjY4X0VwU2g0b2ZkSWVubS1DTjllckVicUlhaGMxZk5RS2JLT3drQTAyY2VITTYxMkFLa0JuSXVJS0F2XzBwZjJDb2NUNTJwRG5ySW15UEhVTFNlbzZrQ1Zxa2cyeldfZGpadnA3YU1zdXVLc1gtb3pzMEs1Q2NLREoyMEhNamxJXzJlT2h0c1NjNElTRlB4bDhPSFBZQUdzTzllNS1VMURPRW9LdElWSWsxc050a3ZPVTB5M3JoWjhVNl94TmkzdGRmZjJ3dXhYVk5pRmZIMG1Ua3lsNlZhcVFmX0ZpbTRLQXpZRU9PTVprX19wNTlkUVlneHc?oc=5)
+  Source: India Today
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic and OpenAI employees fear unreleased AI models too unsafe to release](https://tech.yahoo.com/ai/claude/articles/scoop-anthropic-openai-employees-fear-104505580.html)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Anthropic and OpenAI Race to Embed Engineers as Faith in AI Buildout Wobbles](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjVBQmdpU09pZXdvRmNYTnpTRThRVUxldWJRVDR0dDk5RjVJM0c1WWN1SzU2LXNzakp4aHB5TVlsRjlkdldhWjVlOVRoMW9zZmNXelFKS0IxLVo4OG9JZ0hBcS1SbV95QXpxR0d1Rnh1VWxfNmxOZU85VkhtUGdNMERTdFdhRHhlOFpn?oc=5)
+  Source: Barron's
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Cisco and OpenAI launch industry-first open-source project to safeguard agentic AI](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWWtCckE4TnBzZVU5NW5DLTl2TGtPaTF6VFoxSzNvX2tVaEVtVUlPR3V6MERQYmR6Nng0endiMjdyWVdrcGllM1JHb1UybTcwU1NraW1WTDlpWkxPMGxDZTlCWVhoeERQZUhMT1F5Wm5oU0I3d0tyalZhMkFNcDZ3ZWFqdVRYYnRkWGdaN29vMlNEOFM5VFE0dGxuRVdiVmpQUzZtUFR3dDJldw?oc=5)
+  Source: FutureCIO
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [OpenAI: iFood ran 25k coding agent tasks across 15k repo at $0.04 per run](https://openai.com/business/customer-stories/ifood/)
+  Source: Hacker News
+  Implication: AI agents are becoming more practical for day-to-day workflows.
