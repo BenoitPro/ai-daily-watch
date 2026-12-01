@@ -3329,3 +3329,33 @@ Daily AI watch entries will be appended here.
 - [OpenAI: iFood ran 25k coding agent tasks across 15k repo at $0.04 per run](https://openai.com/business/customer-stories/ifood/)
   Source: Hacker News
   Implication: AI agents are becoming more practical for day-to-day workflows.
+
+## 2026-12-01
+
+- [Anthropic and OpenAI both want limits on AI — here's what that means for investors](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTTVQRjNfN3k5bFJTY05heVFOb3ZvVk93RTNOc2taQmlWQzZKOTRrT3U2VTZyVFMzUENzLUJtdVI5UjloLUpBaEQ2TlZSTS1qZHB3WVRVcUJncnVMLXgxZUdvZmlFaEczM3VKTnBsZDBXVVFoTWd4VDRzQ0FPNEtnY2xyeG9VNE9zbnlVOEl2RUI1Q0NhblNabTNSbk5vZGRhQ0hZU1VYUzBrZkMzMzVJRnJjR2NTZkF5d0ozTlVWM0xaTFpZaTFmUGpab3RqclJqY1E4?oc=5)
+  Source: Yahoo Finance
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5)
+  Source: Bloomberg.com
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI struggles to close its $20B round at $1.25T as Anthropic's IPO sours investors, and pushes its listing to 2027](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY1J5dE5Fb2VJVTV6Mm1raGpsOHlRUjFDQVBGUjBLay03Zk9VSUU2bEFFMmJvOExGbFF2NjBQVFlSY0daaEJkOHgzSUgxZVExM2hpTklpc3RLU0pfNGNUcEptb3dtQUFBY3lQd2xFcERJZGUyNnE2VEtKeVZnTUk4Y0ZoNHZWbHNPR05SMm1UcDR3dDB3WEVJWE1pM3ZZY3VKaUtoSkFDdC1BUE4ycGktbkItWEtOTTlQMHV6RTliRFRmQlgxLTc3M2NUWkdRTWRTVzRXS01qcVg5d1hYbmU2Smhn?oc=5)
+  Source: Dealroom
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI and Anthropic hit the brakes: Is AI moving too fast?](https://news.google.com/rss/articles/CBMipwFBVV95cUxORVUzSVVvZWFGT0JBTlptc1hwNnBjLTJHQXJFZG5PNDZjNmZWcC1jMU5TTWtONFJlbHV0MkpDME5KQWpadkVVZC1QazZ6N0FnT3pDZUN4VzFJRVZYeWtFbEFZRjVtVWM0V2pPazNKV3NncGdfWUZ5eEFqWlA5ckdxWXBYLVRaaU5JVEJtdk9jTGRmamlPNG9Dc2ltck1RdVV5YWxkcEFkUQ?oc=5)
+  Source: Yahoo Finance
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic and OpenAI employees fear unreleased AI models too unsafe to release](https://tech.yahoo.com/ai/claude/articles/scoop-anthropic-openai-employees-fear-104505580.html)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [OpenAI: iFood ran 25k coding agent tasks across 15k repo at $0.04 per run](https://openai.com/business/customer-stories/ifood/)
+  Source: Hacker News
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Why OpenAI and Anthropic are holding back their latest models](https://twitter.com/kimmonismus/status/2125602411540566221)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
