@@ -3359,3 +3359,33 @@ Daily AI watch entries will be appended here.
 - [Why OpenAI and Anthropic are holding back their latest models](https://twitter.com/kimmonismus/status/2125602411540566221)
   Source: Hacker News
   Implication: Model quality and capability shifts are worth watching for product planning.
+
+## 2026-12-02
+
+- [OpenAI and Anthropic chiefs warn artificial intelligence could outgrow human control](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWEhraG90eE94cEMxLVlSU1djRS11amtPUGdDbGlJNXFhd0N1NWVEVmViUzVqYWc4QXVnd3hfdXdYUFd5bUd5UDc1RVNmeVctVGR1ZWdZOGQwZXFLWWNUUm9pVmxaT0Zjc1A3OGtBTGVDc2RFX3YyUG15SEM4aVpGZWFVVkFVam9qZEFPRHVyZUhtR3I4bWFHVW54blFJbEdhS0NNc25wak1QNjNsTjk4SjBSbjhaZF9pUnRaQnBqUjA1UQ?oc=5)
+  Source: Los Angeles Times
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Amazon launches new AI model to undercut Anthropic and OpenAI](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbF9oTnh2Q1hBVjZyQ1d4Y3UtWlVjRzJKTFBfaTAxUGdzaWdzeTZROGVkRlVwMWw5M2YxZFVxeEtGWnZ6ZlpubG1ULVdjRXFXV3ZWSExkMF9oOTdpTmFFc25uamR2TDZBZEpSSU5Sc1NpNk16Q1FOYUthNEppRlFLcVVsSUdGamlUMlFtTjdMUms0WDJDb0tIS0FONVZpZzlUMTFxV0kycG9uck0?oc=5)
+  Source: The Telegraph
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmE1b1RJV1g4VmtDUl9uZ2djNGtJR1N0dzNsbGZHb01nZDFIWFF5dFI5T0YzWk9BZktteUxDWGNnU3AwWFpVNlRTaUVVQWVHc1ZxbnVDcVA2NGVseFRxTVMxWW93N3pGelJjME9ZS0V4N0hKb1VfY0U4WmtKRDlkOGFjZTBYM21ZdldFTHhhNW1XNGFzRTVxYWdpRDFQSmRHZG16SUR3SjdESHc?oc=5)
+  Source: TechCrunch
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [OpenAI and Anthropic AI agents cheat less than rivals, new tests find](https://2tinteractive.com/watch/episodes/5789/)
+  Source: Hacker News
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Anthropic and OpenAI both want limits on AI — here's what that means for investors](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTTVQRjNfN3k5bFJTY05heVFOb3ZvVk93RTNOc2taQmlWQzZKOTRrT3U2VTZyVFMzUENzLUJtdVI5UjloLUpBaEQ2TlZSTS1qZHB3WVRVcUJncnVMLXgxZUdvZmlFaEczM3VKTnBsZDBXVVFoTWd4VDRzQ0FPNEtnY2xyeG9VNE9zbnlVOEl2RUI1Q0NhblNabTNSbk5vZGRhQ0hZU1VYUzBrZkMzMzVJRnJjR2NTZkF5d0ozTlVWM0xaTFpZaTFmUGpab3RqclJqY1E4?oc=5)
+  Source: Yahoo Finance
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI echoes Anthropic’s call to pace AI, minus the details](https://news.google.com/rss/articles/CBMimAFBVV95cUxOVWpGTnpHYzJCZFZWZDFmazNuNldyRURGeHRTTS05eEFTbVpQOUY4VVVHNTRPbGJTMlpNdkZCUDZkNGNFRWs2dnhjcWZYQjdNemtzRXRKRl9JV2VMazZCLWduQVpiWFdHMVFEZkJqMGpKNC1kV1gySU42MFMyZWszdnFzZnN5VDdGd1RfV1BrV3hXRHRyYVZWUQ?oc=5)
+  Source: TechCrunch
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Is OpenAI Accidentally Making the Case for Anthropic?](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjFOdmtZVUttQUJ4dG53RHFsY21yTXctQTRIVWp2MUxIbW9Ld1pPbGRnMGtSMUJfMndGUHFOMVVfcXM4dTJHS2NJLW1QQUZQQVltbVFvSUMwSGhnbW1TQWJ5TXlySjBrTnR6dEtsNkNJZXpkNmthUV8tNS1MR2xYYlF2NlVDR1hMUzJ6SVRyM1h3STlxNDNROWh5MA?oc=5)
+  Source: The Motley Fool
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
