@@ -3389,3 +3389,33 @@ Daily AI watch entries will be appended here.
 - [Is OpenAI Accidentally Making the Case for Anthropic?](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjFOdmtZVUttQUJ4dG53RHFsY21yTXctQTRIVWp2MUxIbW9Ld1pPbGRnMGtSMUJfMndGUHFOMVVfcXM4dTJHS2NJLW1QQUZQQVltbVFvSUMwSGhnbW1TQWJ5TXlySjBrTnR6dEtsNkNJZXpkNmthUV8tNS1MR2xYYlF2NlVDR1hMUzJ6SVRyM1h3STlxNDNROWh5MA?oc=5)
   Source: The Motley Fool
   Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+## 2026-12-03
+
+- [OpenAI and Anthropic chiefs warn artificial intelligence could outgrow human control](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWEhraG90eE94cEMxLVlSU1djRS11amtPUGdDbGlJNXFhd0N1NWVEVmViUzVqYWc4QXVnd3hfdXdYUFd5bUd5UDc1RVNmeVctVGR1ZWdZOGQwZXFLWWNUUm9pVmxaT0Zjc1A3OGtBTGVDc2RFX3YyUG15SEM4aVpGZWFVVkFVam9qZEFPRHVyZUhtR3I4bWFHVW54blFJbEdhS0NNc25wak1QNjNsTjk4SjBSbjhaZF9pUnRaQnBqUjA1UQ?oc=5)
+  Source: Los Angeles Times
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [OpenAI and Anthropic AI agents cheat less than rivals, new tests find](https://2tinteractive.com/watch/episodes/5789/)
+  Source: Hacker News
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [AWS Helps OpenAI and Anthropic Models Run in Private Data Centers](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUxlSDdFMGVqUTk5bVptUnNiRU5LT2JlTFNKaDZwWG5uMEMwcmRjcFpDMVotZVUzS201TWdhQjR0eWZTOGR5YzRRRTdDdE5TTXRHYmJ6Tk1SWDNtdl85NFhIRHpvWHRUUEdqZHktSWxQNmNvV2lsUGZ2aWhNeTVveWU1WTFrOEd1c0dCdk4zQThZVEdYMEVPdGcwd251dDVX?oc=5)
+  Source: The Information
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY1R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5)
+  Source: The Guardian
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Amazon, Apple, OpenAI, Anthropic and other top AI, tech companies urge moving to stronger encryption](https://news.google.com/rss/articles/CBMihwJBVV95cUxOejlJVmYtSVcycm5yNWt4QjRaNTJ5UWdBTWZZd2hsY3ZtWVc0d1JwZk1TQWFYR3Jzd3VBMFRVaWxCOTROVks1UkJpR3FLdTJYdGw3bXNWRFpXZnJRTW5GbVJpaXNHRlpySWwwcFZIM2I4ZmVwRkNEYXBFaGNLRmZrdGJqc2NDbjFMOGFEaHZ4c2NiTXBEUlR3aUg2cWdZQm9fNHNiRENTaGpUZ2dTbjZYS2gxbktSZnpIcW1wVklkOGhyUFFZb2xIWl94MDJTb005TWZaay1mMUVVNGgxelJhRWdpQTRmN0xkdHZJX1dDYkU3SV9WUGh5cnp1RzVtS3hyYWRpVjhQZw?oc=5)
+  Source: Fortune
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- ['Reality checks' are coming for OpenAI, Anthropic next year, expert says](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRE4waVM5dUs3OElfOXdyU210M2tvcnQ2MTllbEl3WE9GVE5qZloxZzROTVRCX1RrdEpoUy15ckE2TkZpeTFXS3lnRkZ4RkpnSFpHQVVZWjFZRl80cFdkN2ZGRFBkeWdyeTk4Z2RUSEo3X0kwN3hVV0ZTajZzQXNCV2phN1dwNTVqb0JBbzRFbmE1M1BqX3VVV21pVnREdDRIVW4ybWlIY1ZnX05zQnJZZzZZQ3FUSm0yc29GblhOM0Nfci0zam9J?oc=5)
+  Source: Yahoo Finance
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
