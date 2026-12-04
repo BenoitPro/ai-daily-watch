@@ -3419,3 +3419,33 @@ Daily AI watch entries will be appended here.
 - ['Reality checks' are coming for OpenAI, Anthropic next year, expert says](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRE4waVM5dUs3OElfOXdyU210M2tvcnQ2MTllbEl3WE9GVE5qZloxZzROTVRCX1RrdEpoUy15ckE2TkZpeTFXS3lnRkZ4RkpnSFpHQVVZWjFZRl80cFdkN2ZGRFBkeWdyeTk4Z2RUSEo3X0kwN3hVV0ZTajZzQXNCV2phN1dwNTVqb0JBbzRFbmE1M1BqX3VVV21pVnREdDRIVW4ybWlIY1ZnX05zQnJZZzZZQ3FUSm0yc29GblhOM0Nfci0zam9J?oc=5)
   Source: Yahoo Finance
   Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+## 2026-12-04
+
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [OpenAI and Anthropic AI agents cheat less than rivals, new tests find](https://2tinteractive.com/watch/episodes/5789/)
+  Source: Hacker News
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV1MwLTlDeDlXbUl3U193Q2FoXzlCSmNCLW9VbjFRUDdSY0VuYTZ0NkZWbTY1U1Y3QkpuZWVjNER5RS1hdUJMb011dmRVRzQzUklqRVFQVUJPZzgxclJ5YUdUQUR1VmZ5dnhqaERQc2NKX0FxWUtGTFJ1NzJ5MHlzM0lNWkFUd2UtMXJvQzFSRVRWYlhua09ES1hFNlltZ2ZUYWdGeEgyZk9wWEg4RzcxTDBDTkJnaHpmU3hXZmtVZ29BclU?oc=5)
+  Source: Forbes
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb0NGcE9Dd3hwbFpEdU85VjVqWXlIc3lQTnJkMDg2VGFDTDZNNFZWRTU5QTdzb3dHdzFXV0VJc0RPMHZfUm5jM2JhaHRPQUk4dFdBcC1rZThkalFwTXotWVp4OC1WbnZjT2JOS1B5Zjk5QUJ5SHVDQUdMOEg1eHFGbFF4ZXYyQlZm?oc=5)
+  Source: Bitcoin Magazine
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Tech Futures Tumble On OpenAI News After Anthropic Breakout](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU1djc1N2anpXOG1JNWRRbUdWYzBMU2RwVjloRTA2VDZKSldEeFVVblVOVTZyS1hfS2xoelk4QjZsRGg3S3NOVnFRc1lRdS1WcWtkZHFaaGc3QlFYZjczYUV2MHNxbUt0OHZDa2lUQmx5ak9yUEp1TEFEanNhVkRRSk9WSkZXcFJaWV9pX1VQdjQxUWZMX0wtcDRSeGxKcnJGZExJUkVxbE9aOXU5aHJuNFZaaU4xcXM5UWYtV3JyMVpPWU4yeUtRWDhjZ18zQV9WdFg0R3RjSElhbzhi?oc=5)
+  Source: Investor's Business Daily
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzRrc0pISTZyMm5NZVRPbmxPZnRkQk81NVNWcExtakdVazV4Y01qMERqZGtZQU51eElYNzJULXVNUms3RXEzb0pFcFcwSWtpMUpZUHBpQTMybWd0dzUwRHFfZVd4OGR3aDVJSmV4UVF1MGU0TU5CR3J0bzNocU1MTUhNMGg4YmVVU3NHYVJWWU0tOVVEOTlIRU9tR2ltWjdFdnc0aWx4Nko1WTR1cktfVjJTenk?oc=5)
+  Source: The Verge
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI CFO Dismisses Concerns Post Anthropic IPO, Backs Investors Amid $45 Billion Cash Burn](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTW5PZHZPOFctbEFjTWpPcnRYZEhoV2U1ZUxENkxOTEZkbzU2MHZUaERKM2M5YnBsSnprTHdCVERhcURreWRlWm9MdWdhMVFQN0V5andQZ0NXSVV6bEpULTlCc0Qwb1R5VWVrMmVieS03Z3ptRTRtY0xES0FfZXlaT083ejZ5enZUN2t4OWpodVUzQkdOSEZWTk04TUszTlhTeHFMcWRlYWlVemYyOXJ6NTF3cmZaRXZhRnExLVVaSV9STXB6d2ZYNlFNeGJKSk1fLVZRX01LNHpSRnM?oc=5)
+  Source: Benzinga
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
