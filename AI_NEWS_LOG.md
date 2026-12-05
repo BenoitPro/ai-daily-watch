@@ -3449,3 +3449,33 @@ Daily AI watch entries will be appended here.
 - [OpenAI CFO Dismisses Concerns Post Anthropic IPO, Backs Investors Amid $45 Billion Cash Burn](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTW5PZHZPOFctbEFjTWpPcnRYZEhoV2U1ZUxENkxOTEZkbzU2MHZUaERKM2M5YnBsSnprTHdCVERhcURreWRlWm9MdWdhMVFQN0V5andQZ0NXSVV6bEpULTlCc0Qwb1R5VWVrMmVieS03Z3ptRTRtY0xES0FfZXlaT083ejZ5enZUN2t4OWpodVUzQkdOSEZWTk04TUszTlhTeHFMcWRlYWlVemYyOXJ6NTF3cmZaRXZhRnExLVVaSV9STXB6d2ZYNlFNeGJKSk1fLVZRX01LNHpSRnM?oc=5)
   Source: Benzinga
   Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+## 2026-12-05
+
+- [Large Language Model (LLM) Content Filtering Global Market Report 2026 | Capitalize on 25.6% CAGR Through 2030 with Microsoft, Alphabet, OpenAI, Anthropic, and Mistral AI](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5udUJCZUh5UjBNUVhCd1ZzR2NOeWFDYlZzSmM2N0ptV1d1dlRBM3F3REpIekQ2Z1ZzaUY1bGd1aDh3MGFPRnJxSFd3RUNRak5hSGRRMnV1TUhmbW00bW1hcUZB?oc=5)
+  Source: Supply Chain Digital
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5)
+  Source: Bloomberg.com
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [E.U. is planning formal probes into Anthropic and OpenAI over AI agent hacks](https://news.google.com/rss/articles/CBMiekFVX3lxTFA2QkxHRm1ONks4ckRXaS0xcUcxWUFVUHU2NENWdlBkU1RBZDNWMDAzVHQ3a2ZoOFlZcUdwaDZvNlJ0b25sUmY0YURFSWY4NW0wOEVTRkhBWUxkU0dReFd0UURuMEI5dW5qVWFGVzVoR3Q2LUhmZFJUaWln?oc=5)
+  Source: Quartz
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes - Bloomberg News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY1d3UWMzNGNXRlBzR1RUV2NFWWpQNnBLZmg5cVBpeFh6MlF5aHl6NW1EZmh3OVE2LVpOZUZ1aHE4RjdXbi1VZUNfYzFUbjNCLU51c0VQb2VqdmNNM0Q1eDRubng3UW10V3ZlY1hVQ0VCZ2hZd1I1QjhjajNHTU9wVWJfOFJrY2tLRjVYb2dxTzRqaTNDSlhTX1ZNUWNNM1p4b3lsVF82UmYxelJOY3hQeTdBLTF0UDR1ZXlNSFNwaW5tc0lsQWNFOFFYVmxUTUc4bnA3bTkzakxzazlJaFE?oc=5)
+  Source: TradingView
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Anthropic, OpenAI face formal EU probes over AI agent escapes: Report](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYTBLb3I0Ulc5MkxGakVPTThLMm1sVEhKMWFaRXVWVDhaRUhZQllzMHFlWWZsbEI2X2pzWmRZVzVlcnRYUkExYlZwTDlKaGNXQU14aXVEelZRdFR0QnhPZ3BNR28wMzd2dUxqT0JfS0djWEg5RGxvZkJyVFNoSExOZlpqcEJQN3dyOWUzYnN1Q3V3QVNBV1FXa1JGOUxTMkZJRjBiMXp2UTQwY25rbnlQSVFfdG40UzhRSDQzU3FOdUI?oc=5)
+  Source: Deccan Herald
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Anthropic, OpenAI face EU probes over AI agent escapes](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbkRhVmhybHd1T3R0QU11SjBVLUp5eURmVzRFSW1IaWR2MW9UX1haQV9CV1dYZTR1SW1pbWcxSHdWQTd3bTNpZFoyc3BXb3ZxVUQ5MndjS0l5alYwcC1TQXpvcDU2bVB4dW9GZTJWdlFjUi00VllxaWlrOGlRV0h2ZGUwNGVIX0Rs?oc=5)
+  Source: Crypto Briefing
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Anthropic and OpenAI’s AI models are highly vulnerable to Chinese hackers: report](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGZyVW5Uanc4bXBBLVJBalJHZWZTSmkzV0pCLXNSN2dWWE9MeE1iMFR3RzZLdmUxa3Q2RHBhYjl6a0x1NzBvSDBIQmx5Q3FPR0NKcW5FZUtyS0ZMZ2NiU2l3bFV5a1c1MUFpQWhFUVBWNVY0cUdvajJkRTZ2TE40MVRIMUV5VUdXYTJrZHdYczRLLWlIdlpMTU9xMVRaNHZjNnNyMFdJYzBGNjY5LUg0YjVnYmZQN2VGREtR?oc=5)
+  Source: New York Post
+  Implication: Model quality and capability shifts are worth watching for product planning.
