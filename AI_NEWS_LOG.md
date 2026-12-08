@@ -3539,3 +3539,33 @@ Daily AI watch entries will be appended here.
 - [AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5)
   Source: AP News
   Implication: Model quality and capability shifts are worth watching for product planning.
+
+## 2026-12-08
+
+- [Microsoft and OpenAI's AI Agent Club Leaves Out Anthropic, Google](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmVkVkdWMHdjb0liWlZBUEk2M0JjWFlxTFRhRkliVmZWbkRPeUw4RVktQWV4QVpEX2ZYVlljdE5CdlJpdjRPV01IUlozckNUd1ExdXR2bTdzOUVfMG5GOUJoTGJUeHVKcTFVaHZzQ3hraEx2LVpuR2VpcjBVRjQ4dEFPT2Y?oc=5)
+  Source: UC Today
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5)
+  Source: Bloomberg.com
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHJkS2k4YmlQZDhZUDRfZnItYjJxNk1nNEduTEtxTnB4ekJaTER5Z2dhVmdQVGtTb09Ja0ZfZVZ2dGVKTXpZREV1cVUtY2JOZHpnaGp4NFVlZHJIaVFJa3RHOWlTX2JkdHRPdnFJV2Z3NWh3VTZXSnhDbGxqaHJ4QmRfSHE5cU02MHhuRkVHOGNBYmotTUMzd0xkb1NLLWw4SkJJeDIxSzZ2Y0HSAbABQVVfeXFMTVpMNDhKV1hCOWNLdnZyQ3EzVU16UG9HRi1VSGVSblotY3llY3ptOEN5NWJIcy0wQjBuU0hIMS1OU0hXSllQR2JBXzZXVXpBWHpFdnhNbXRjRVlyQ2p6b0MxcTcwdGUtaTNMaXRwRlNSQ09ZMk1rNjhIZzhrZHRfZ0VxR3FRdmhScmdobUtOdnJVSVJ3anROMF9JTnpxOHE1ajBFZDVGQlN2YlozOUZXOVY?oc=5)
+  Source: SecurityWeek
+  Implication: Regulatory pressure is rising and could change shipping constraints.
+
+- [OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZWb2JLWFRGY2xOZEZTMTNYak0tdHFyVWllcnljb0UwbnkxNmVldTNGSEc1WXJEbEk3WHV6LXBWalZRLW5yMnoyVlN0alF3ejFVQXM3ckxnY3VLLXA2NFhWWFhvYjh4MU9LNnFtS2ZPbzZyWWZUZzdCbmxoSlRyeGpobU1aMWZqTkNiU1EtakdYUmViUVFLNm5tbTBkclc1ZmE5M1pHQ2U2QdIBrwFBVV95cUxQOHZDdC00eWhCY2VFb0dIM2JpdWwwQkpxTUVocV8zSkVQTTRieHRHQVVRLTc2RlBWV3RnUmxmUHRtS0ljandnRnNqY3BiUGJIRVlNX1dSYXk2YjlfSXRiOFdHT2RmV1FsWmFrcHc3Q1cwcWUtYlNnZTVwck8yVWMwdmZZaTEzS0x5a0wyR3RlMjlGcWk1Qm9qV0pOSXplUWgtaG5XdU0xOEhRS0dCd0F3?oc=5)
+  Source: CNBC
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Microsoft's AI ambitions have it lagging OpenAI and Anthropic 'deliberately,' Mustafa Suleyman says](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZV9aN2oxUWVlb0V5cFhnX1FDMDF3eU9lcDU5LVAweXNnOG5tMjRQOXdDQjBXLURfam9hNlR0V0RQaXBoMjRjT3pQT19JRWtJbVZrZXRBWUNUcV9SNXNINnJHal9sLU1pU3ZmLUlXTHUzYTlTa0U5U1NONnJheEtUZS1iSzZrSnNEYzJZS0ItUEVkeGk2VzhvYjN4SHZrNmZM?oc=5)
+  Source: Business Insider
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic, OpenAI discover 'serious' weakness in elliptic-curve cryptography: NYT](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUlzdHF3d2xxU21fYkxIZ3pVQURRUkRpY1NnQTBkbUF4QnhjZVVQTm43RmtOWENpTV9vb2hRaGpjZnpzckRObFlvUHJWRUwtZ2V1aXZxUmdUOVB6RFFYXy1nV1BqeV9mZXozQmJ5R1lEU0ZuUjd0ZGZEZWpWVUFfamp4azd1c05hUnJSSDZ0bWYyeEtHY29PZnB3ZE0xN2xlYU5VWUROYWtjSW5PYVE?oc=5)
+  Source: The Block
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI and Anthropic speed up post-quantum security upgrades | ETIH EdTech News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRkMzalM4eWxBSnNEQmIwbFZpVEpRd2c2U2V3SVU2a2dlUGNaY00tVXZaR0doUFhybWZRbU5hejNWdERuX29YQTZRYUNqRmFqaW56SjdKckFQTThuSmF5aFBqQWg5ZUVad082RGdKV0QyNzhzZ1JLYkJfNThYOXkzMnBxTy1wVEtHNGljekZtcU91OVFKWTM1a2NlZHFfcE13b0RvWXp4ZEk2WUpPRjktYWNHTm5SdDZZM2Zz?oc=5)
+  Source: EdTech Innovation Hub
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
