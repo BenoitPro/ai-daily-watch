@@ -3575,3 +3575,33 @@ Daily AI watch entries will be appended here.
 - [Low signal day for AI news](https://github.com)
   Source: Internal fallback
   Implication: No strong signal surfaced today, but the daily log still captures continuity.
+
+## 2026-12-10
+
+- [Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5)
+  Source: Axios
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Google's new enterprise AI agent allows users to tap into Anthropic, OpenAI models](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNC0yLUFkSi1UZ0lmMGxpckdldU5WT2dQYWt3V2hoc3A2SENPbV9DUklCbjJsVW9mejlLSjBkTFpKN28ySFBIbTFCYUJuN2FRTk5hLUZ1UE16bktxRVlRcXdGWHNNOUVNMGJnelBXczdnNjNQMlRCdGl5T2hPS2pBODZmMFZCZVJIcmNWM2tjNXdkQ20tbURzbGo3S2xJT1BXUDRMWmxMX3Q1RGVJZEN6MzVqSzAyNlZpV2c?oc=5)
+  Source: Seeking Alpha
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRzFCZ2E4WkNsc3lKbFpXbFJOUFU5X3lqa2RweFhmQWRhajB5cVJUOExKS2VRR0tXZ1BGUUZxcnBPN19nYlJBb3VsRFJnWHA3SG9ObHZzYlRITUxCZUxsUjdDa1FKSWFUaVl3QnlDSGlnT1c5QzNueVhfUjRLZlJjdmF1ZTctQlYtNEdVdDRnTXhpbWlSbnBSRTN4RlAtYUVRX3lCejBQYTkzdkNvc0FuVGVBWDRmVmFrV3lGVjhDZGhXbEFvUXZHRGExMXBxOVJ2U1cxdUlZS2Y5SkUtOHdqZHIxT0RBZ294d0FQRG5B?oc=5)
+  Source: VentureBeat
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Amazon Diverges From OpenAI, Anthropic on Taming Rogue Agents](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0lFZlBrRURWYnBGMFY4eHRneW1DM1hDX1pfSWg3UjVabWN2bzhLY0VkN01keEZWb1VjdnZBVi0xeXo2X0ZTU2tXMkFRQnBwX1FXbkZrc21VVjJGQUlfX2VTTFBLbUo1aWJMX2ctMTVMS09ReVBSRGVZYVRITWdjRkVtZFBtWHhYWGFXTFg5QWl3QkppeXEw?oc=5)
+  Source: The Information
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models](https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5)
+  Source: WSJ
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes)
+  Source: Hacker News
+  Implication: AI agents are becoming more practical for day-to-day workflows.
