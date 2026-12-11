@@ -3605,3 +3605,33 @@ Daily AI watch entries will be appended here.
 - [Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes)
   Source: Hacker News
   Implication: AI agents are becoming more practical for day-to-day workflows.
+
+## 2026-12-11
+
+- [Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5)
+  Source: Axios
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Anthropic, OpenAI employees with newfound wealth want family compounds, often with $10M–$20M budgets](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTC13Y2xHY2FhNVJpY3VDUVdUQ280MWpQYnlOOHZWN0lIVGdLMDd0S3lzUWxFUjFnSkxONm4tZHlfRTJxNjNadW8zeEFUd3BLUjhoSklVbE1mQTZQY3Q0SlRwRk5PWW9wZGkzd00yZEJsTVg2bUFSSTRBVEowdjAzUVhvMDZDYXdWbUQ5Rw?oc=5)
+  Source: Fortune
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic and OpenAI headline $240M San Francisco housing pledge](https://news.google.com/rss/articles/CBMihAFBVV95cUxNa2h4NjVEaEVjS2h0akttbmU4X1ZhUDgxRmx0aXZYNkRFYXVfV0k4MWdkT2gxTmVBRTY2a2VwZW5rYmNDQUVFaDA5SUZUSjJsWTN2VHk0MlFpanVCUHhMc0Y0NFd1RlV3ZS1ZeE5lbFlrY0NEbHdkX0ZKRUVqQTR6Vjl6WDM?oc=5)
+  Source: The San Francisco Standard
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI, Anthropic announce $240 million S.F. housing fund](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd3g1cW01c2ozcWtRNjRjYXJ3RGtWX1R0SlViUUREblZXY3ZIZkVxd0JZM0JRNWdEMU1KamRXeUpmRnlXSmdGUGpQdHFoY3A0dXZlLWUzYmtvYTBia08yVUltSUZUaG5fYUdPNHNuOU1HdHQ1VXo5aFJTS0NfbGlWcjFDODBQMkEwM2VR?oc=5)
+  Source: Mission Local
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models](https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5)
+  Source: WSJ
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Anthropic and OpenAI to fund low-income housing project in San Francisco](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkU4N2RlMlV0Wmc2TlV2N1RQOFB4MjdVWmVjR1VITGpON2ZGeXZXd3p2NC1FU2FUTlVaZ2xQWVZfOVR5QTFCdzBNX2NRcVpQUUJUNU1HSzV0dC1sMXMwVnA1ajBlYjhIUGJUZUVtemV0cmVQcFZhTUFfaXdCWUdYS09WYVZ6U0xCQXZUNVZkTm9DU0pJYThvRDFOcm3SAaQBQVVfeXFMUElIOEdLNzIzakljak9CZXZVeVF6SDVjUzVZOXZrdUN0VElGTUc5VHBxdTdfNW1XZ25hSGIwZGhsTDRFOG85VWc1YnJvX1RRT3R0a2huWTNCRFVoN3FnZ2IxcjlBdTlDZk9qeGZUbGxKMmZ6S3BabC1EQUNFTnRBNTd3UzlyZURzbmRVTTJYN2tBYmR2VEFBSEF1aFJxWkNHb0JIMTU?oc=5)
+  Source: NBC Bay Area
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI, Anthropic commit $200 million to San Francisco housing fund amid affordability crisis](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnBxdUVpdGxNZmlBZnEwOUtwTF9NSjMzNTA5MFdGZ3NKaFJtVktmdHFoQzBjRnFOazV3Qk5GLW1DX2pMdjRxcVl3NEx4T0F1dmFQVUNCSm9YbkhmNlptOFg3NUUzUUg1c0JRbm45X0lnSlBxODdJaExXZXQ0TTRram9TbTRSV2lZMUF4M0E2Zw?oc=5)
+  Source: CBS News
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
