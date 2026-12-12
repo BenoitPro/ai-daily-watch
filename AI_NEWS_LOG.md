@@ -3635,3 +3635,33 @@ Daily AI watch entries will be appended here.
 - [OpenAI, Anthropic commit $200 million to San Francisco housing fund amid affordability crisis](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnBxdUVpdGxNZmlBZnEwOUtwTF9NSjMzNTA5MFdGZ3NKaFJtVktmdHFoQzBjRnFOazV3Qk5GLW1DX2pMdjRxcVl3NEx4T0F1dmFQVUNCSm9YbkhmNlptOFg3NUUzUUg1c0JRbm45X0lnSlBxODdJaExXZXQ0TTRram9TbTRSV2lZMUF4M0E2Zw?oc=5)
   Source: CBS News
   Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+## 2026-12-12
+
+- [Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5)
+  Source: Axios
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Anthropic, OpenAI employees want to build family compounds with their newfound wealth, often with $10M–$20M budgets, real estate agents say](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGpyNGRaLUxWMkg5eUg5TS15c3ExcXZncEYzR2tWN3lXMkN3akIyXzVLMm1kaUMwNG4tM3RxdEh4WU5NWFRDQmw4VWY1N0hMWUJzWWtjelU5d3B4T2xuQkozRmVyUkE0YW5DaGhqcW8zbFdPaDNRSzBGRmY3T0M4QWNwWTNGY0diTThlN19oc2s0bzJzeENHcUhBQi1iX3F2?oc=5)
+  Source: Yahoo Finance
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Crypto-wizards beg OpenAI and Anthropic for access to latest super-models](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNWpacEpWR0FyUDg2NkFBTGhEVWtma0UyWlNYSHktZ2RUckY4c25tZi1UNDAwWVJPNlJpVWoxRWg3QXBUNi13Vld3WGdPVWMtQlgxUjA0blRGOXlZSDVSd0ZTZHh3N3Bsd2YtQzdObWotYm01S2IydzktSVZzYUVhbzdXQUFVQkFtNmswbUZTWnQtczd3bVl0V19Zcm5JTjRiaU1VUEl1bC05U2VXMUs5eTlTcWc5ZjZxM1h3bHM3VDN1dnhGTFQ3bUxR?oc=5)
+  Source: The Register
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUxhZmR3bzZXa0F3MXlOZUFVekdxbUZNa1BpdUlyUG1mS24tUm5BeFRKejJ5WHBrU2ZMYXdhSC04S0RBcHVjVFpJMWZlVVdsSGN6ek9yZ19rYmZTbWJLcm91cU5QR1MtYUoyeVRkTFp1bVFCLXpubmNTYm1EZGhoT2x0dFJtMHFPdER1U3hSbkFLMTZvWExzRGo3U3oxT2JDRTQ2anpyb29zSkNZZ09MMGYtTzNrTjJSYktVSnQtZ0pzRjk2cnMxVkZRcG5RVUpOSEVfSDRDRFJDbFMyWGxuZw?oc=5)
+  Source: Scientific American
+  Implication: Developer tooling keeps getting more automated and competitive.
+
+- [OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut](https://news.google.com/rss/articles/CBMihAFBVV95cUxORWVCQjBnam1yaXF5WGhjRy1VX21QMTEzWDlyVnlzWTd1OHJaY3c2NlBEY0RTY20xdnBaZ3FUS2dPc3h4LXVyS1g5YmNyUmp1YzJfVzFnVURFLWNGenJuRVRJRElmZ2hvNmdjYkFZZVRGcU9uQ3dIN01UbFljLTVqdXJnOTA?oc=5)
+  Source: Business Insider
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5)
+  Source: Reuters
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic, OpenAI invest $200M in Bay Area housing](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWJVTThvQnZkRlhLMEoweGNjMzNOZ0dqdnZwOFNXYzc2QU04ek5MZjljX2VhX1dEa3dERVktNWVzR05maXl1ZWJrMTVmSS1zanNxb2xuc3JvVlgzX203emJEcFBtcEw5dkVPci1kTTJMU0RkaTR3clU0T3B4REwxZ3d2WE94ME5YRTJzdE5VcXdTN0lT?oc=5)
+  Source: RealEstateNews.com
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
