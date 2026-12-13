@@ -3665,3 +3665,33 @@ Daily AI watch entries will be appended here.
 - [Anthropic, OpenAI invest $200M in Bay Area housing](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWJVTThvQnZkRlhLMEoweGNjMzNOZ0dqdnZwOFNXYzc2QU04ek5MZjljX2VhX1dEa3dERVktNWVzR05maXl1ZWJrMTVmSS1zanNxb2xuc3JvVlgzX203emJEcFBtcEw5dkVPci1kTTJMU0RkaTR3clU0T3B4REwxZ3d2WE94ME5YRTJzdE5VcXdTN0lT?oc=5)
   Source: RealEstateNews.com
   Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+## 2026-12-13
+
+- [Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5)
+  Source: Axios
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Math war erupts as OpenAI undercuts Anthropic proof claims](https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5)
+  Source: Scientific American
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUxhZmR3bzZXa0F3MXlOZUFVekdxbUZNa1BpdUlyUG1mS24tUm5BeFRKejJ5WHBrU2ZMYXdhSC04S0RBcHVjVFpJMWZlVVdsSGN6ek9yZ19rYmZTbWJLcm91cU5QR1MtYUoyeVRkTFp1bVFCLXpubmNTYm1EZGhoT2x0dFJtMHFPdER1U3hSbkFLMTZvWExzRGo3U3oxT2JDRTQ2anpyb29zSkNZZ09MMGYtTzNrTjJSYktVSnQtZ0pzRjk2cnMxVkZRcG5RVUpOSEVfSDRDRFJDbFMyWGxuZw?oc=5)
+  Source: Scientific American
+  Implication: Developer tooling keeps getting more automated and competitive.
+
+- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5)
+  Source: TechCrunch
+  Implication: Regulatory pressure is rising and could change shipping constraints.
+
+- [‘We Should All Be Worried:’ Over 200 Experts Slam Anthropic, OpenAI Over Cryptography Restrictions](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSFpNWGlZTkg0ZGRIQWQ0NFpVS1k5N2Q5TllPMXRwckhQZWc4UVRwdVpSNmc5RVI5bDduOTlBZmlpa0tXLWx1UXhZQzFXZF9CZ1RhbHdqYmh3WW5NRXBuSjVxTUNVZzcwUTFMTzNaVDY5ZElBX1BkeWlDRWZ1Y2tOTlRBVEtSNUlNQnpFNlB0dzlKYnRseWJKM01RMXhxRnZLbmpUR0Rtc3FsRTVOallDc0RvMWNjeklWVlZSU0VnajhWWmhTS1EtekNHU0hxMXoyWWw0MzhuSUwwRTF5Yk5VMg?oc=5)
+  Source: Benzinga
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5)
+  Source: Reuters
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut](https://news.google.com/rss/articles/CBMihAFBVV95cUxORWVCQjBnam1yaXF5WGhjRy1VX21QMTEzWDlyVnlzWTd1OHJaY3c2NlBEY0RTY20xdnBaZ3FUS2dPc3h4LXVyS1g5YmNyUmp1YzJfVzFnVURFLWNGenJuRVRJRElmZ2hvNmdjYkFZZVRGcU9uQ3dIN01UbFljLTVqdXJnOTA?oc=5)
+  Source: Business Insider
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
