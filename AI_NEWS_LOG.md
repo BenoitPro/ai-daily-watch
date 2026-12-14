@@ -3695,3 +3695,35 @@ Daily AI watch entries will be appended here.
 - [OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut](https://news.google.com/rss/articles/CBMihAFBVV95cUxORWVCQjBnam1yaXF5WGhjRy1VX21QMTEzWDlyVnlzWTd1OHJaY3c2NlBEY0RTY20xdnBaZ3FUS2dPc3h4LXVyS1g5YmNyUmp1YzJfVzFnVURFLWNGenJuRVRJRElmZ2hvNmdjYkFZZVRGcU9uQ3dIN01UbFljLTVqdXJnOTA?oc=5)
   Source: Business Insider
   Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+## 2026-12-14
+
+- [Anthropic Shares Drop on Lockup Jitters, New OpenAI Model](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVRvV01UcFJpcFFhamthSUVtYWtsbUNzbVFfWHlZWVE1eHM0VmlLZndsNDlCRFFyU1g4cjBkMEVlT1BpUUJmakJjRklVU0t1V2pyUU1Rejl0cEh3RVJtbTBpZk1ia3JRNF85c2Zpdm95TzItZHRTamc3Q0E1ODYySXdjbG9EY0N5TXdxZ2FhWWFhMjBocV9MdjVQQ09DcmVBNVZUR3c3dTM2ekk?oc=5)
+  Source: Bloomberg.com
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5)
+  Source: Axios
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Math war erupts as OpenAI undercuts Anthropic proof claims](https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5)
+  Source: Scientific American
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5)
+  Source: TechCrunch
+  Implication: Regulatory pressure is rising and could change shipping constraints.
+
+- [ChatGPT Head Departs OpenAI: Reportedly Set to Join Anthropic](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qcm55M2t2NmhLSVE1VEhGVXQzWHNRc1l1XzJVanViaUVzQnJjWFgwS2VFVXRoNFJFLVdxdFN1YnVyS0s2bmlwTlZPSmlxNHNHRmtJ?oc=5)
+  Source: eu.36kr.com
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic CEO Dario Amodei said the artificial intelligence giant does not know what happens inside AI models, telling CBS News program "60 Minutes" the technology is "unpredictable." | via ANC 24/7
+
+Link to the full story in the comments section.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMkRyWmJuXzhzVG5qcU1mVDFMSE15Nkh0ZzJ4bUswSGFPYndidElsUUtabU5uVXhLQzNJTUg0M3ZfX1E2eVRTTzJRQzc4QVVwNnozSGFaQ2VaeXByRjdzQldVakFTeUVoaFBnRENQMndfOVZVUFI0c09hZFA1V2E5eEgwN2ZVZ0JENUNrb3BEY2ZNUnhJS21oVFZFOXBQcHdMdHNqcE9Qb2FRVUR1SUYtLTAwRkVmNXRJSnAtUFZlckxaS2RrZVJza0xROW9wdTEzYW53Z3Zn?oc=5)
+  Source: Facebook
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes)
+  Source: Hacker News
+  Implication: AI agents are becoming more practical for day-to-day workflows.
