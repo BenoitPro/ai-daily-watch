@@ -3727,3 +3727,33 @@ Link to the full story in the comments section.](https://news.google.com/rss/art
 - [Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes)
   Source: Hacker News
   Implication: AI agents are becoming more practical for day-to-day workflows.
+
+## 2026-12-15
+
+- [Ask HN: Are OpenAI and Anthropic models sabotaging your LLM related work?](https://news.ycombinator.com/item?id=50891487)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Anthropic stock rises ahead of lockup release as OpenAI closes the gap](https://news.google.com/rss/articles/CBMiygFBVV95cUxNSkdabHhzdnVnZ2FZa3M2VTV1R2lXX1hRWnQ2MTljMmVBZnF5Z2ZONGI4OThXQ01xOGlxdTlqamxBWU5Ra2hwLXpPY0wzR1dkNHdPZzdFUXF5NDRCRENwbkRvUTlpdmNxaGlKbm5PaVA1WWVLUXlTNTB2T0xNSlJGa0ttVmFIakdMX3QxMUQtZGZaTUdTSVZDZ3JZUEFKY2RJeUhKMno1eU1jWTVLVTg4TGU4SzJQR1RuZnhxY3lBWXRFb1Z1UjBCeUVn?oc=5)
+  Source: Yahoo Finance
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic Shares Drop on Lockup Jitters, New OpenAI Model](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVRvV01UcFJpcFFhamthSUVtYWtsbUNzbVFfWHlZWVE1eHM0VmlLZndsNDlCRFFyU1g4cjBkMEVlT1BpUUJmakJjRklVU0t1V2pyUU1Rejl0cEh3RVJtbTBpZk1ia3JRNF85c2Zpdm95TzItZHRTamc3Q0E1ODYySXdjbG9EY0N5TXdxZ2FhWWFhMjBocV9MdjVQQ09DcmVBNVZUR3c3dTM2ekk?oc=5)
+  Source: Bloomberg
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkE0MmNlRXZDcVN6X0NUZTJYd2Q5YmsxdXdzbGxmSTJUUzIza0JZa1RGY3dNT0dWbmRxLW5qa0Vtbk1nNkpseFJONll4MlVtZjhrcEV1cGZUalVueWRWNGpINVdZN3JYSDhLVHlqUDFvckwtcG5UTWVkaFQxVlBtZlFR?oc=5)
+  Source: Axios
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes)
+  Source: Hacker News
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Google Launches Gemini AI Agent to Compete With Meta, OpenAI](https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JxNzNvVEc4Z2hGS2lUM1ZWSDNubTRoSVFveVd1YlJ3VF9GRXpBT3d2aGowTGVLS3M3b3JIdDJxSkJvRzBfZ1E4UDBScjBtWVRGQVNnTU0xdTF1OGp5bnFKRDNrQkRjckxhajFEZWU3LU9BZkJYSWpTVGM4SWx4QjlfcXBET0kzZUlxRUs0em9NYmJMM21IVU9OZFNyZkdqTUwtZlZBRjM0bHNJX0Iw?oc=5)
+  Source: Bloomberg
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Math war erupts as OpenAI undercuts Anthropic proof claims](https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5)
+  Source: Scientific American
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
