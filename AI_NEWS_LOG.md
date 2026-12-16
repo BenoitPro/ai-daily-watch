@@ -3757,3 +3757,33 @@ Link to the full story in the comments section.](https://news.google.com/rss/art
 - [Math war erupts as OpenAI undercuts Anthropic proof claims](https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5)
   Source: Scientific American
   Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+## 2026-12-16
+
+- [Ask HN: Are OpenAI and Anthropic models sabotaging your LLM related work?](https://news.ycombinator.com/item?id=50891487)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Anthropic stock rises ahead of lockup release as OpenAI closes the gap](https://news.google.com/rss/articles/CBMiygFBVV95cUxNSkdabHhzdnVnZ2FZa3M2VTV1R2lXX1hRWnQ2MTljMmVBZnF5Z2ZONGI4OThXQ01xOGlxdTlqamxBWU5Ra2hwLXpPY0wzR1dkNHdPZzdFUXF5NDRCRENwbkRvUTlpdmNxaGlKbm5PaVA1WWVLUXlTNTB2T0xNSlJGa0ttVmFIakdMX3QxMUQtZGZaTUdTSVZDZ3JZUEFKY2RJeUhKMno1eU1jWTVLVTg4TGU4SzJQR1RuZnhxY3lBWXRFb1Z1UjBCeUVn?oc=5)
+  Source: Yahoo Finance
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [More AI agents than employees? Anthropic says artificial intelligence is outnumbering human employees by 8](https://news.google.com/rss/articles/CBMimgJBVV95cUxOai1qRmhmWWZDaFBGZXNzQ3pvOW5kN2ZjM2piS3VwenJXazhzMERxaGFld3FMZktzZG9uRzc0UWIwdUtHVkR2dGpkcHFKNEdjZjFQUlZsX2h6YzlaaS1LaDZYYjB4SU5YckFTdHRMV2tqbXRRRnZuVS1xb2NvZWJDcFVMRzFScTZfX0tjZTFqT01pZzhuRk93dDlCRWpnQTM4UUg3TjlBcFNYbnV6a1YxWm1tejNqZ1p3UjM2U3FmTnZFcVc0ZVFhclQzWUhWQjd6ZmxPZFozZlF5akVzWGUzaHpKNWo1UlNPUHUtaXRSN3A0SC1xMkVxN3FSc2dka0tZS01zbnF0TlA5Z1dMQmZyN1lBbWJXUktNQlHSAZ8CQVVfeXFMTmc3bVF2ZjB5YUQ5RTQ5OXV6VjlqQ2tjSmZtdi1NeE5GT2YwNG5nRk1MYUgwYjB0cjdqVzBRYi1mMFVvQzY4QlZSU3EzX25lOVZVZWs3OG1XRmtkOHNvMVZxei1VLUFCSzhzZmxDUTVRSVFGUU5rYV9CdTdnMUdsN3dzSUpZbFlHNF8wOWdsQ250TklaQncyRFdIM3lHMzJyUlNlNDFNT2l1OHVBd0V5TGx1NU1oQWxYbGtaaHBZUVFJclR4cHZHVXFtZFJVWTg2azFyWWlCcGNpN2IyNXRSTjJYV29TampCRjhNTWJEUjQ0eUk3Sktwbkt0QVVVcHczSFh5X3JXSGROUmIwTWRkNFJpTTRhUXRiTEFFWmVlM2s?oc=5)
+  Source: The Economic Times
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkE0MmNlRXZDcVN6X0NUZTJYd2Q5YmsxdXdzbGxmSTJUUzIza0JZa1RGY3dNT0dWbmRxLW5qa0Vtbk1nNkpseFJONll4MlVtZjhrcEV1cGZUalVueWRWNGpINVdZN3JYSDhLVHlqUDFvckwtcG5UTWVkaFQxVlBtZlFR?oc=5)
+  Source: Axios
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Bill Ackman Calls SpaceX 'Most Differentiated' Among OpenAI, Anthropic, Says He 'Wouldn't Bet Against' Elon Musk](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTG9GRjhxYjdRSzk4UUVjSjY4dlJuZ3JkVmg5VDBCaGdTSExkd3ltbm9mcFVtV2o0eGUzM09yUWNDSXMtWDJSVVN0VW15N2xMWFdsS2s5Z1FSYlNSLS1leWRQTmJBR3lzb0dfLVFGbUViSURVMHU0SFFxcjdxc0hQeWdvUWFNbUxMRGNvaGxLbkRnU1RKZlpoaG93?oc=5)
+  Source: Yahoo Finance
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWkNDaGU2UV9jXzgxNUJoYUdZVFNkY3N6SDZnTHVaQkpsR0xMR3JYY0ZDUEpLLUZySG9vUXUyQm0wMXprcGpYdm1aQXFnZVNGXzZVMG55NXRjM3NHTFVWNE15YTY5czhxQnk0SmNSRnpGcnd5cV91VlNOU3JOUVFweXJnV1JWUy1OMGlvZXJCcGZzRUk?oc=5)
+  Source: Yahoo Finance
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes)
+  Source: Hacker News
+  Implication: AI agents are becoming more practical for day-to-day workflows.
