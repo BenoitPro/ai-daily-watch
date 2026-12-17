@@ -3787,3 +3787,33 @@ Link to the full story in the comments section.](https://news.google.com/rss/art
 - [Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes)
   Source: Hacker News
   Implication: AI agents are becoming more practical for day-to-day workflows.
+
+## 2026-12-17
+
+- [Ask HN: Are OpenAI and Anthropic models sabotaging your LLM related work?](https://news.ycombinator.com/item?id=50891487)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [4 states sue Anthropic, OpenAI and others, seeking to halt "high-risk AI models" over safety](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5)
+  Source: CBS News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Google says its latest cyber model outperforms competition from Anthropic and OpenAI](https://news.google.com/rss/articles/CBMixgFBVV95cUxOS08xUnBvLWxwQ1Z0REUtVnBrRzFqLWZ6ZUZwcENncXp6SlNGaHhZbEYxODAyRmxQVGFwUjFCMTlLOUNpNlp3cEt2dTZUc1cyVDdKX2oxODByejJ5WjBZVVVXYVZPam9qS2hyaVJYNUJGdVpsNFJBX3lQQWotWlc2YlJRV29QOE5xdGVIcmtnUEttZWVCUnF0WEVGTkJsdjAwRzlDdTd2SkxQTk1LVzljUFBQSFN2QWs1ekszM1RKY0pLR0NjVnc?oc=5)
+  Source: CNBC
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [OpenAI fires back at Anthropic with Skydive, its bold new tool](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHo1aktDd2xQamFUa1BGcWdNaTRIMk9UeUk0c2NQM2k1QmJVRVFpbEVqS3FRTV9zQWFRaldqMEZnZkxNTE1RMW00dkhXb3ZpOGN3bXprSjIxN1VEUHRkQWhabjZvamJ5WE1YYW1aRXdNemt4YUIwZkppdXFIb3dEQ3hOZ2U4QTV5SVFFZXYtOVloWXNvZ0pmQVQ0SGUzMHZwa0V6dEEyUQ?oc=5)
+  Source: TheStreet
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI](https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5)
+  Source: BBC
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [States sue OpenAI, Anthropic, other labs to halt frontier AI development](https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5)
+  Source: Axios
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI’s latest round remains unfilled as investors see Anthropic as a safer bet](https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0x2MTVIVUZJTTdJQ3RZT1c1LS04OUI3OXdyN2UzaTV5Y2loYVQwX0twVG10dnBLbW9IcmR4aTVkWFJ6QUFwLWF1QUNrNjEyTUZsbGl0eS1EOEphelVzMXdrNkN2d0Q2MFV6LWtXR1hhYXpielh3d21Zc1d5RXlsMXNuX1YzTlNBYlRrLVhsQmxKb0thc3J6ZWNibw?oc=5)
+  Source: Fortune
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
