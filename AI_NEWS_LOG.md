@@ -3823,3 +3823,33 @@ Link to the full story in the comments section.](https://news.google.com/rss/art
 - [Low signal day for AI news](https://github.com)
   Source: Internal fallback
   Implication: No strong signal surfaced today, but the daily log still captures continuity.
+
+## 2026-12-19
+
+- [OpenAI and Anthropic launch keyboard-less AI tools, intensifying tech race](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLMDJzMHlyRi1wb2RGTjFOTFg2V0FjODVUbFVROG5udkpsLVc1ejBIS0hRLUx5TTZiSDk4cFFsRjV1TTlsWFFVWDN0UVhBLXloMFN1dGQtcEVDSGs?oc=5)
+  Source: Fox Business
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUG9WYTdYY2ptSlphQ2hfYUU3YmRqeWNJNmRjWWtJM2tfazRDSkJGWVJOMndpNDNlQmZHYlgzcmJRbDRqcTVtZGpaRWRiM01TclRVN2dDVVVXdlJHQnBMQWdnWWNoU1RZNmsyeFRjZlo0R1RVajRZSDFQZU10RXJXR3NqNXdWVnFORzZOUlBYb2FjTW95aHdGdHB5dlk1bjFIOWlscUZ1Ri1JOUZwQkpOdWI0M1ZPOUVYcThYbnV2U1pzbFpqajhhRG42QWNJcjZBeERPVGl5QUJhWHJKNmkycQ?oc=5)
+  Source: VentureBeat
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [4 states sue Anthropic, OpenAI and others, seeking to halt "high-risk AI models" over safety](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5)
+  Source: CBS News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch](https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5)
+  Source: CNBC
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Ask HN: Are OpenAI and Anthropic models sabotaging your LLM related work?](https://news.ycombinator.com/item?id=50891487)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Neel Nanda Joins AI Researchers Quitting Google, Anthropic, OpenAI](https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXEyN09kTXpwNFB0VjR1clpjV2prUTZBQTFNcWZTTHUwdWNObnJjb1dKYUNtUkdYYkJfXy1YYXlRSUotMmNZaTdqYjdQVnRJTXQxVEpsQ0VGbVczZ3pfdm5qTVdBLTZtMTVHSlNEdERBTTRScjU1aUtFV1JRM2dqOTZCeFdtNkRscnUyMjBCMjBJakdoc0lQcmxHUQ?oc=5)
+  Source: Newsweek
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic will block Claude from assisting with LLM pretraining, starting with the next Opus model](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN28tNGVDSFAyM1dIMGpOcmxpMXpKaGxFdG1aVVhLTWdySUpHMFQtRWFKTWpHLWp0UGVsNEJmdjB1MGxNbkZINE92V1RfVmxFa25wMWczLVZHbW5yandCRG8tdzQyUGtLM2NMWFY2TmM2NTNySXg2eWRERGMtTVlOMmdHMjR2Y044SFhVT3BKdk5vNzd0TXJwV1NYOWp0R09MRFdtQ21iOVJRYkltNnVqWkpCN3lGZUpWX3hFM1BzcmEtNjR0V2JDWg?oc=5)
+  Source: XDA
+  Implication: Model quality and capability shifts are worth watching for product planning.
