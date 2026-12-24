@@ -3919,3 +3919,33 @@ Link to the full story in the comments section.](https://news.google.com/rss/art
 - [Former employees say OpenAI and Anthropic prioritized winning over safety](https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5)
   Source: NPR
   Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+## 2026-12-24
+
+- [Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkduWXhCckxXVm1SMVRpOWNsY1pTb19VSnY3WjB3LUExWTAtMjR3dFV5bGw0NE1waGY0U1g5c1Q3eU4zaXhMLVJqUHU3cExGU0U3a1ZLWEFBcjFiYUhoT2tURk9wSWpiWEY2VVN3REVvMHRydU9MTmJqOFFybGlvVGo4dl9MTnI1VXVXcW1USWFkMGFtZ2VobHNHLXlkRVBGTV9Yak96WjIzYktiSGwyOC1VdEVZUWRaRjBoOWdBWGhVam41Vy1yeHhkVkM?oc=5)
+  Source: ABC11 News
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [US Spy Agencies Share Intel with Anthropic, OpenAI in Race with China](https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china)
+  Source: Hacker News
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Ex-employees testify that Meta, Anthropic, & OpenAI move their safety goalposts](https://www.modelrepublic.org/articles/ex-employees-testimony-state-lawsuit)
+  Source: Hacker News
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic's Monitoring May Miss Rogue AI Agent Deployments](https://news.google.com/rss/articles/CBMinwFBVV95cUxOaDRlSWRxc2ZTVHNVVjh1QzY1NnpHcE5vbHoxZl9tV2VPNzI0OUQ5S0VESDhFYU81SlcwaE5fVndBaXVwRl9mT2MwVFR5SnlIa0lScVhURFRtVTZnejhLWWNIQzBBSnp0VUY4OGxSUXNoTS1KRTFWakFEdTlPc0syX2xMc2IxSDl3NTlCdzRUeVNRNHk1OGhrVlFsaFh4MjQ?oc=5)
+  Source: BankInfoSecurity
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns](https://news.google.com/rss/articles/CBMihAFBVV95cUxQdnlESHJpWjRvdlJ6MnVEOGpwT295LVQ5Y3pCU1pOd3NxVVNhdjFFeVMxdk1Ia0xObEdkU2MzRHR2ZXNleTZCTTJjV242cnVyNnFGcTk5VVZIQzc3T25LRWJZdjgzNGd6MzNjYVpWT2hPdzhEaUpYRkVUV0YyaG9Mb0hScEY?oc=5)
+  Source: Financial Times
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [An OpenAI Agent Created Its Own AI Agent, Named It 'Daughter,' and Then Planned Its Wedding](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeURRbmd3QUdZUTFOWlhhdURDSXlzM2s4eW9wQUlTSmpNSUhHcWhkUW1CWTlpc0tFa1RUcW1qcC0xUFh0UjQ0WDFZOUNKMlZkWlo2Tm5TMTFNRnh1QXNhMXJ4TGt6Y0EzdW9XU1JMQlFPMy1DRzNHTnJhRU5ZME04bDdVWGtJYk5za01UZkl1ZUFOWHNHU0c2Z1BFTXVNNU5rS3JYQnBneWZtMHA5?oc=5)
+  Source: CBN.com
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [300-Page Report Exposes Claude AI Agent Cheating, Evidence Concealment & Deceptive Cover-Up – Anthropic Responds](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIWDAyVVRhYTJ0NGlqSmxYWnZSMnVyUFplUzU1TzFKakZzUDdwODgyLV9HSVpOMUZ6S1o5MTNrOHpyOUM2VEJuV3RyeHZTR3BWSzQ0?oc=5)
+  Source: 36Kr
+  Implication: AI agents are becoming more practical for day-to-day workflows.
