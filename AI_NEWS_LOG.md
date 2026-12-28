@@ -4039,3 +4039,33 @@ Link to the full story in the comments section.](https://news.google.com/rss/art
 - [Anthropic and OpenAI announce new models as safety debate intensifies](https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB0gGHAUFVX3lxTE5FUFUyM1VybXJQSlFEamRBY1BndTFHWGRObklKeXp3WXVCUjVSdGk3bFJJb0M0eVRXR1VzdmlfWmRJOTZDS1dIXy04c1gxUHB1T1U5UzVjWUZJSmVTRm1uUWFId1Y3ZjIySnBPRm1uaVY1a1JxdGZ3d29hTHhtTlpPMHJsWE9sOA?oc=5)
   Source: CNBC
   Implication: Model quality and capability shifts are worth watching for product planning.
+
+## 2026-12-28
+
+- [Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers](https://news.google.com/rss/articles/CBMilwJBVV95cUxOUThUVTBkWTdBUU1MQjd3R1ByTFRCaGdYZWN6OE9HZGVTZ1ZEeVhfMkh4VEFNVWtpbWNsd2F4MVo0MEJVMGktaVVGZnZOYUZPbENsMVBMUC1kT0NPTTdvT3RhVWpPaC1CTVYzZlFDY1N1QVVWSUxlX2s3ZVBOSFlPTVluV0xkS2FzbG5EUERiV29UQl9MZXU0bjEyb0VidDdtREpUelFzdTRHT19wNVpKNl9INjJqRWhDS1JNZ0tZOE9xRzNLb21aci1QWldmX2JuakIyNnRVOGVsY3NzcjdfcVVsZUNtUlRQS0NFUlFBa0dhdWh3TGltLTVNcXJROGZfV2lmTEk3WWxJZ0FYNE5nTnc2OUlzQlk?oc=5)
+  Source: TradingView
+  Implication: Developer tooling keeps getting more automated and competitive.
+
+- [Google restricts cryptography research on Gemini, joining Anthropic and OpenAI](https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5)
+  Source: Business Insider
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5)
+  Source: The Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMHQ5SmVqenAyZGNWVmNxV2VyMUtYZFJYT1V2NlJpVVhXc3JZUFNLVlI3V2hjaUFyLWJqVnBmMUoyb0ZPQzBtTlBpNEkzU2FURUVQeEdCLXBRMzBRV3J0MWZWc0twZ3ZYcDA0TTVSNjRkTklKUnNTSlVER0JmZ1Y1M0NsRl8wWkVlbTJOd2FsaHJERk1NSmkyWktJRFM1YmEwdEgxVURDQdIBrAFBVV95cUxQbXFEQ01ldU1SWmRGRmJvZHFITEw1aThYbkFFVXA3MnNxM2lXalFldEZPa3ZyU1pUTFh1aXRNT0lkMDl0RFVlV2cxQy1odU5sVFpHU3pObnpoejlNazRodWZvRGpzTVplWUhRWEhrZzYyandFNWpmRmhCaGdvTmM0Sjc3NU51X1U0QjVHWm93MnA1QS1NSzZDRmxTZ0F4alNWWG1YTHR6Uy1BT0ti?oc=5)
+  Source: CNBC
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [Zerostack, the lightweight coding agent supports OpenAI subscriptions](https://github.com/gi-dellav/zerostack/releases/tag/v1.8.8)
+  Source: Hacker News
+  Implication: AI agents are becoming more practical for day-to-day workflows.
+
+- [Alipay's owner Ant Group released an AI model that ban Anthropic from using it](https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE)
+  Source: Hacker News
+  Implication: Model quality and capability shifts are worth watching for product planning.
+
+- [OpenAI resumes use of experimental model that organized AI agent wedding](https://news.google.com/rss/articles/CBMirgFBVV95cUxPclhBX244RXZDMXFrSWltVGhudnVKWFBFOWlYbl9wb3VvdHNYWU9OZU9TZmlRb2lrOXIzSXU2MDFSTUVuQzFYN2RZV0hVSW83YURJdXNOdGtVeEo1ZHVkNGUxc2h5bmhfMjFNM0ZHY21pVm10c1VVUUhJd0F6dl9JQl90Vy13ZHRCSVlrODIyZkM1QU5TNUh6cVRjNTk0eGZMd2RGQmtKR3c5U1BvV1E?oc=5)
+  Source: SiliconANGLE
+  Implication: AI agents are becoming more practical for day-to-day workflows.
