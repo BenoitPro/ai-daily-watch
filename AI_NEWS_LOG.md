@@ -4075,3 +4075,33 @@ Link to the full story in the comments section.](https://news.google.com/rss/art
 - [Low signal day for AI news](https://github.com)
   Source: Internal fallback
   Implication: No strong signal surfaced today, but the daily log still captures continuity.
+
+## 2026-12-30
+
+- [DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzhGbHdMdmU2WFR3LXFrcXJ6aW1pVHA2LVBYX1dyN05BaWdVejBFemhQdjhpcW1jRGdNdXBqaUhJenUtdTMzRlBvajBUR0dKNUgxLWQtM2dmRm9ibENySko0UUFqdnhoVWVibUl2aDVaS2Z0S2U3XzNEV0p5YWZjWVRiWmhRSUdkZ0llU1Nsam5KYTBDUnBjekpubW1SRlo5cUtRYXhEbDJlcmRWYUxoMEh1LVBoY2hNNE1mb0QyaWoxMnc5cjgxS0NpTG5DWEFuREsydzRKeGx2QTZEWHpBVkVGSGZNdEFsc2NiMk1VYmx5YXBsMkFF?oc=5)
+  Source: Yahoo Finance
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5)
+  Source: Reuters
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic stock has been soaring, while OpenAI has a $20 billion problem](https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjRRbm5aVVVlck5HbWI4SFh0MmRNdnliR2RQSWNLNHEtLUtwbUhmaXctYWJaaEp5UzVERzNmTkNaRExJY0lwWXFST2toQjRlTzNNamNYYV9EcTNILW1aNlFQQXYwdWFhaTVOVHBXY3k0TWtaR09QSENTSVlEQlk5V24xbEJKMExLVGM3dWQ2WmxrZS1VM3ZFVy1IYlFNU09UaVpBdnJQR1dSN2dOSnZlRnkyQ25Ob2F0ZlhYRUJDN1BGZnZuVElKU3JR?oc=5)
+  Source: Yahoo Finance
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic’s Loss Could Be OpenAI’s Win](https://news.google.com/rss/articles/CBMihwFBVV95cUxQU0NKSTNYbE15aERiUWJoNEhkM3BkXzNUZ0c5WFBreDk4S0hwSDhqd01zc3pRYXBrYUNVZjNReW4wQ1M2N2hBd3dqclFhVHhHcVJ0Y1kwc3huTlA3dElQdGcySW1ZTXRscDNHQjctWWJZYlR1UzRTMG1zYmRKd0NOZ3JyVkZRYms?oc=5)
+  Source: The Information
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Arthur Hayes Calls Anthropic and OpenAI “Bad Businesses,” But Won’t Bet Against Them](https://news.google.com/rss/articles/CBMiogFBVV95cUxPQllRc2M2bWtBSTZydGZBZGF5NXZPZU5OdzJXVUVaWkI1YU43aTVrLUtpZ0wyRTdXVjVjbHRYeTdiTWtqNXg0cm1JVi0wM0ZkU285ZGFvb2dVaW8xLTgwdXF1ZXA5ck8ybjhJdW05cVJxYm1oSFpyc0RqSXdSSHRXWHphOUw1Y1c4ZDMybU9IaWJMZzQxTEc0dTFfUTFGMjhpMWc?oc=5)
+  Source: Yahoo Finance
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnhqUVZDZzd6UzNFbmRMdjlsRUg5TnV6dXBpdUdFN1lsUmoxU3ZoUnpwUjkyVjV1R01ma0NKZHpua2lXZGRtcVZsVlhZeUJfQUN6UGctSzdQeVdXbk5UUm8wcDZfQnlwaXhWODRlVXhIWVVuWXc3QjhNSFprbENUeWQ5SHphbnU2c1hUYWxWbXNQc0E?oc=5)
+  Source: The Information
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT2J3WG16VGlrSnJXZVZDSmtFSGdIbHBwVVNWZ3pYTVR4LU1FSHZuX2dEYWRKMzNIeUc0TGtSRUFya0VXMWNPeE1BV0tOUzB5RUI2QVhJWE9qVTlUME9zVGtFRHBDMmNzUVhENm9KTGpnV2duWmkzREM3MGYxMkx1b3YwWjlzV0t3cVBndTVwckFCSkp3WU5naUoxU0RZa3VoZkJxTWp4czJ2Nm9RTnA4MmI0dFE0NU52MFdsMVRyOXlXMzEtY3d4X2ZrRDV5aW9HNUYybUlpTTAtZHJmRmc?oc=5)
+  Source: Stocktwits
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
