@@ -4165,3 +4165,33 @@ Link to the full story in the comments section.](https://news.google.com/rss/art
 - [Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5)
   Source: Reuters
   Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+## 2027-01-02
+
+- [OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEFGMW1Ec3NVTzAyU3p0SGZGcW9mT0k5bERabS0tU1ZUaEd6c1VyWmNXSkxBdUFRbFA0R1hMY2N0a2pieEN3WkFxTEF2cF9QSmI2U1BDNlVCZ3RnSHpOTkZ1NUpsNml4TmNmSEtYR0VHRzFNaEozUzJpMVBsME93SWdHdkRRV0o2aV9rdjh3ZDM2WU5wVzdfNA?oc=5)
+  Source: Business Insider
+  Implication: Developer tooling keeps getting more automated and competitive.
+
+- [SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5)
+  Source: The Decoder
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5)
+  Source: CNBC
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic Stock Forecast 2027: How the Rally Could Shape an OpenAI IPO](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVUlmZ2c4SUpBdEtvOEJXVThvNnA4UlBVSGdrZGIzdEU3SEk2RmZYZmNFQ0VXeGlXTFVwckxOZDl6UUlUcjNlTkc0NWRtX2taVmlyZzQ1YjhSYU14aUVoUEJyaWpvZ2JSR3J5UUVjQXFGakQweHUwZFJ2TnU3bHItSWpRWmtJQlFiWDlwNjJHSlR4cTZhV195NU5VM1FUZk5TRFlublBGYl9jNnFtYlN0bW1FTWZmSjZ6b1RnZg?oc=5)
+  Source: FXEmpire
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic, Google, Meta, OpenAI, and SpaceX CEOs to testify before U.S. Congress in february](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNVROaFBJeVhUOEhiMGU1Q080b1N6UVd4bF81d1dEQTZseVZxMVNUYmlvR2E1OXJfal94TnJKTkR6SUZxZ0hOWXBuTFF3eHZzbDIwYXpMUTNvamkwdEZVdXlFLWVDSWVEaGdZQ1p6ejl3a1BkQUlPYU1XQXVxekZhanBWc28tS0FzTE9CNjByVzZ3cjZ4VGxKQlZHQTdqRE5ZYkQxT1BFUHBIS2Z4ZDJ5QnRCSXlmOXVHVkxSUEx6M0oxem5HYnBFbmlFQzlsMXNJN281eWM0eWZHaFF6Y2J2Z0lEZ2xqMGZWMFpONA?oc=5)
+  Source: Escudo Digital
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [OpenAI Takes a Dig at Anthropic Over 'Spyware' Backlash After Claude Secretly Collects Users' Device Data: 'We Thought About...'](https://news.google.com/rss/articles/CBMikgFBVV95cUxPNFY4WGFwTExBSmRKaDZmZncxMTgycUp3VGV4WVJYNzZzNGFSYVhIWEN2aXFDQzdsNHpyOE9vcjJlQ2c5dWtaRk01dWtfVkxxeGxmUmZlZ3Z4TGlYMEQzYzlsS2x5cEF0Mm9wdGgtR0pyUjR3enZWU29oZDlpdWxtTjA1SFdFUGEtRWt1OFFfX1Vqdw?oc=5)
+  Source: Yahoo Tech
+  Implication: Worth tracking for tooling, product strategy, and workflow changes.
+
+- [Anthropic blocks attempted cyberattack following Google AI code theft](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXFQQU1VZk9faDF4TDU5eUdEdXlHbmw1R1pVQkZKM19CSUhrNDBNTE91SWo5cEFCNkpaNzRDQkJhSlAyVS1iYXgzcklNUF9lMEpjbjNnenhPa1A4WnNiY3BuMHg1UFRVbi1JMFJFNWo4OWdHVzI5eVg3cnVTaVk2d21oNFptemJGOUVTUlRuSlFDaWotc3dlWVpMQXNScWpaVEsxSUx4ZVQ?oc=5)
+  Source: Euronews.com
+  Implication: Developer tooling keeps getting more automated and competitive.
